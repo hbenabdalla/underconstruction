@@ -956,6 +956,23 @@ section{ position:relative; }
 }
 .footer-links a:hover::after{ transform:scaleX(1); }
 
+/* Footer — social row */
+.site-footer .footer-social{ padding-bottom:1.9rem; margin-bottom:1.9rem; border-bottom:1px solid var(--line-on-navy-soft); }
+.footer-social-label{ font-size:0.68rem; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--on-navy-70); }
+.social-list{ display:flex; flex-wrap:wrap; gap:0.9rem 1.9rem; list-style:none; margin:0; padding:0; }
+.social-link{ display:inline-flex; align-items:center; gap:0.7rem; color:var(--white); font-size:0.82rem; font-weight:600; letter-spacing:0.01em; opacity:0.86; cursor:default; transition:opacity 0.3s var(--ease); }
+a.social-link{ cursor:pointer; }
+.social-link img{ display:block; width:36px; height:36px; border-radius:8px; box-shadow:0 0 0 1px rgba(191,221,255,0.26); transition:transform 0.4s var(--ease), box-shadow 0.3s var(--ease); }
+a.social-link:hover, a.social-link:focus-visible{ opacity:1; }
+a.social-link:hover img, a.social-link:focus-visible img{ transform:translateY(-3px); box-shadow:0 0 0 1px #BFDDFF, 0 10px 22px -10px rgba(0,0,0,0.6); }
+a.social-link:focus-visible{ outline:2px solid #BFDDFF; outline-offset:5px; border-radius:10px; }
+@media (max-width:640px){
+  .site-footer .footer-social{ flex-direction:column; align-items:flex-start; gap:1.1rem; }
+  .social-list{ display:grid; grid-template-columns:1fr 1fr; gap:1rem 1.4rem; width:100%; }
+  .social-link{ gap:0.55rem; }
+}
+@media (prefers-reduced-motion:reduce){ .social-link img{ transition:none; } a.social-link:hover img{ transform:none; } }
+
 /* ==========================================================================
    Marquee (tech stack strip)
    ========================================================================== */

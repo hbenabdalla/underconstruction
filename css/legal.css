@@ -1,7 +1,7 @@
 /* ==========================================================================
    KBM corporate privacy and support pages (/privacy/, /support/).
    Builds on css/style.css (tokens, header, footer) and css/product.css
-   (buttons). The reading layout follows dbmanager-privacy.html.
+   (buttons).
    ========================================================================== */
 
 html{ scroll-padding-top:6.5rem; }
@@ -32,7 +32,6 @@ html{ scroll-padding-top:6.5rem; }
 .lg-tag{ display:inline-block; margin-bottom:1.6rem; padding:0.34rem 0.8rem; border-radius:999px; background:var(--white); color:var(--navy-deep); font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
 .lg-hero h1{ max-width:14ch; margin:0 0 1.2rem; font-size:clamp(2.2rem,4.6vw,3.6rem); font-weight:700; line-height:1.08; letter-spacing:-0.02em; }
 .lg-hero p{ max-width:34rem; color:rgba(255,255,255,0.86); font-size:1.05rem; line-height:1.65; }
-.lg-hero .lg-draft{ width:fit-content; margin-top:1.6rem; padding:0.3rem 0.75rem; border:1px solid rgba(191,221,255,0.55); border-radius:6px; color:#BFDDFF; font-size:0.82rem; font-weight:600; line-height:1.4; }
 .lg-hero .pd-actions{ animation:none; margin-top:2rem; }
 /* The whole artwork is shown at its own 8:3 ratio, so the towers are never cropped. */
 .lg-towers{ display:none; }
@@ -114,6 +113,6 @@ html{ scroll-padding-top:6.5rem; }
 @media print{
   .scroll-progress, .site-header, .lg-toc, .lg-towers, .footer-social, .edge-stripes{ display:none !important; }
   .lg-hero{ min-height:0; padding:1rem 0; color:var(--black); }
-  .lg-hero p, .lg-hero .lg-draft{ color:var(--black); }
+  .lg-hero p{ color:var(--black); }
   .lg-grid{ display:block; }
 }

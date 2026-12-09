@@ -1,0 +1,119 @@
+/* ==========================================================================
+   KBM corporate privacy and support pages (/privacy/, /support/).
+   Builds on css/style.css (tokens, header, footer) and css/product.css
+   (buttons). The reading layout follows dbmanager-privacy.html.
+   ========================================================================== */
+
+html{ scroll-padding-top:6.5rem; }
+
+/* ---- Skip link and focus ---- */
+.lg-skip{ position:fixed; top:0.8rem; left:0.8rem; z-index:1200; padding:0.7rem 1.1rem; border-radius:8px; background:var(--white); color:var(--navy-deep); font-weight:700; transform:translateY(-200%); }
+.lg-skip:focus{ transform:none; }
+.lg a:focus-visible, .lg button:focus-visible{ outline:3px solid var(--navy); outline-offset:3px; border-radius:4px; }
+.lg .lg-skip:focus-visible,
+.lg .site-header a:focus-visible, .lg .site-header button:focus-visible,
+.lg .lg-hero a:focus-visible, .lg .site-footer a:focus-visible, .lg .lg-cta a:focus-visible{ outline-color:#BFDDFF; }
+.lg .pd-btn:focus-visible, .lg .nav-cta:focus-visible{ border-radius:999px; }
+.lg main:focus{ outline:none; }
+
+/* ---- Header ---- */
+.lg .nav-primary a{ opacity:0.9; }
+.lg .nav-primary a:hover, .lg .nav-primary a[aria-current]{ opacity:1; }
+.lg .nav-primary a[aria-current]::after{ transform:scaleX(1); }
+/* style.css loses the pill's side padding to .nav-primary a; restore it here. */
+.lg .nav-primary .nav-cta{ padding:0.5rem 1.2rem; }
+.lg .nav-primary .nav-cta::after{ content:none; }
+/* Keep the menu button above the open panel so it can also close it. */
+.lg .nav-toggle{ position:relative; z-index:1001; }
+
+/* ---- Hero ---- */
+.lg-hero{ position:relative; overflow:hidden; color:var(--white); padding:10rem 0 4.5rem; }
+.lg-hero .wrap{ position:relative; z-index:2; }
+.lg-tag{ display:inline-block; margin-bottom:1.6rem; padding:0.34rem 0.8rem; border-radius:999px; background:var(--white); color:var(--navy-deep); font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
+.lg-hero h1{ max-width:14ch; margin:0 0 1.2rem; font-size:clamp(2.2rem,4.6vw,3.6rem); font-weight:700; line-height:1.08; letter-spacing:-0.02em; }
+.lg-hero p{ max-width:34rem; color:rgba(255,255,255,0.86); font-size:1.05rem; line-height:1.65; }
+.lg-hero .lg-draft{ width:fit-content; margin-top:1.6rem; padding:0.3rem 0.75rem; border:1px solid rgba(191,221,255,0.55); border-radius:6px; color:#BFDDFF; font-size:0.82rem; font-weight:600; line-height:1.4; }
+.lg-hero .pd-actions{ animation:none; margin-top:2rem; }
+/* The whole artwork is shown at its own 8:3 ratio, so the towers are never cropped. */
+.lg-towers{ display:none; }
+@media (min-width:961px){
+  .lg-hero{ display:flex; align-items:center; min-height:calc(min(100vw, 1280px) * 0.375 + 5.5rem); }
+  .lg-hero .wrap{ width:100%; }
+  .lg-towers{ display:block; position:absolute; right:0; bottom:0; z-index:1; width:min(100%, 1280px); height:auto; pointer-events:none;
+    -webkit-mask-image:linear-gradient(90deg, transparent 35%, #000 75%); mask-image:linear-gradient(90deg, transparent 35%, #000 75%); }
+}
+
+/* ---- Body ---- */
+.lg-body{ background:var(--white); color:var(--black); padding:4.5rem 0 6rem; }
+.lg-grid{ display:grid; grid-template-columns:minmax(0,15rem) minmax(0,46rem); gap:clamp(2rem,5vw,5rem); }
+.lg-toc{ position:sticky; top:5.5rem; align-self:start; max-height:calc(100vh - 6.5rem); overflow-y:auto; font-size:0.88rem; }
+.lg-toc h2{ margin-bottom:0.8rem; color:var(--navy); font-size:0.7rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; }
+.lg-toc ol{ margin:0; padding:0; list-style:none; border-left:1px solid var(--line); }
+.lg-toc a{ display:block; padding:0.3rem 0 0.3rem 0.9rem; color:var(--ink-70); line-height:1.35; }
+.lg-toc a:hover{ color:var(--navy); text-decoration:underline; text-underline-offset:2px; }
+.lg .lg-toc a:focus-visible{ outline-offset:-3px; }
+
+.lg-content{ color:var(--ink-70); font-size:1rem; line-height:1.75; overflow-wrap:break-word; }
+.lg-content section + section{ margin-top:3rem; }
+.lg-content h2{ margin-bottom:0.9rem; color:var(--navy-deep); font-size:1.45rem; font-weight:700; line-height:1.25; }
+.lg-content h3{ margin:1.6rem 0 0.4rem; color:var(--black); font-size:1.05rem; font-weight:700; }
+.lg-content p{ margin-bottom:1rem; }
+.lg-content ul, .lg-content ol{ margin:0 0 1.1rem; padding-left:1.3rem; }
+.lg-content ul{ list-style:disc; }
+.lg-content li{ margin-bottom:0.45rem; }
+.lg-content li::marker{ color:var(--navy); }
+.lg-content strong{ color:var(--black); font-weight:600; }
+.lg-content a:not(.pd-btn){ color:var(--navy); text-decoration:underline; text-underline-offset:2px; }
+
+.lg-defs{ margin:0.6rem 0 1.4rem; border-top:1px solid var(--line); }
+.lg-defs > div{ display:grid; grid-template-columns:minmax(0,12rem) minmax(0,1fr); gap:0.3rem 1.6rem; padding:0.95rem 0; border-bottom:1px solid var(--line); }
+.lg-defs dt{ color:var(--black); font-weight:600; line-height:1.5; }
+.lg-defs dd{ margin:0; font-size:0.95rem; line-height:1.65; }
+
+.lg-note{ margin:1.4rem 0; padding:1.3rem 1.5rem; border:1px solid var(--navy-14); border-radius:14px; background:var(--navy-08); }
+.lg-note h3{ margin-top:0; color:var(--navy-deep); }
+.lg-note > :last-child{ margin-bottom:0; }
+
+.lg-cta{ margin-top:1.4rem; padding:1.8rem; border-radius:14px; background:var(--navy-deep); color:var(--white); }
+.lg-cta p{ color:rgba(255,255,255,0.86); }
+.lg-cta strong{ color:var(--white); }
+.lg-contact{ margin-top:1.4rem; padding-top:1.2rem; border-top:1px solid var(--line); font-style:normal; }
+
+/* ---- Footer: text lifted to AA contrast on deep navy ---- */
+.lg .site-footer{ color:rgba(255,255,255,0.8); }
+.lg .footer-links{ flex-wrap:wrap; gap:0.4rem 1.8rem; }
+.lg .footer-links a{ padding:0.35rem 0; opacity:1; }
+.lg .social-link{ opacity:1; }
+.lg-slogan{ color:#BFDDFF; font-weight:600; }
+
+/* ---- Responsive ---- */
+@media (max-width:1100px){
+  .lg .brand small{ display:none; }
+  .lg .nav-primary{ gap:1.4rem; }
+  .lg .nav-primary .nav-cta{ padding:0.5rem 1rem; }
+}
+@media (max-width:860px){
+  .lg-grid{ grid-template-columns:minmax(0,1fr); }
+  .lg-toc{ position:static; max-height:none; }
+  .lg-hero{ padding:8.5rem 0 3.5rem; }
+  .lg-body{ padding:3rem 0 4.5rem; }
+}
+@media (max-width:760px){
+  /* The closed panel is off screen: keep its links out of the tab order too. */
+  .lg .nav-primary{ gap:1.8rem; visibility:hidden; transition:transform 0.5s var(--ease), visibility 0s 0.5s; }
+  .lg .nav-primary.is-open{ visibility:visible; transition:transform 0.5s var(--ease), visibility 0s; }
+}
+@media (max-width:560px){
+  .lg-defs > div{ grid-template-columns:minmax(0,1fr); }
+  .lg-note, .lg-cta{ padding:1.2rem; }
+}
+@media (prefers-reduced-motion:reduce){
+  .lg *, .lg *::before, .lg *::after{ animation:none !important; transition:none !important; }
+  .lg .edge-stripes span{ opacity:0.03; }
+}
+@media print{
+  .scroll-progress, .site-header, .lg-toc, .lg-towers, .footer-social, .edge-stripes{ display:none !important; }
+  .lg-hero{ min-height:0; padding:1rem 0; color:var(--black); }
+  .lg-hero p, .lg-hero .lg-draft{ color:var(--black); }
+  .lg-grid{ display:block; }
+}

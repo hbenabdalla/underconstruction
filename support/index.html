@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<!-- DRAFT: requires KBM legal/privacy review before publication -->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Remove the robots noindex line below after KBM legal/privacy approval. -->
+<meta name="robots" content="noindex">
+<title>Product Support | KBM Kuwait</title>
+<meta name="description" content="How to request support for KBM products: what to include, installation and troubleshooting help, security reports, subscriptions and contact details.">
+<link rel="canonical" href="https://kbm-kw.com/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KBM Kuwait">
+<meta property="og:title" content="Product Support | KBM Kuwait">
+<meta property="og:description" content="How to request support for KBM products: what to include, installation and troubleshooting help, security reports, subscriptions and contact details.">
+<meta property="og:url" content="https://kbm-kw.com/support/">
+<meta property="og:image" content="https://kbm-kw.com/KBMLogo600.png">
+<meta property="og:image:alt" content="Khorafi Business Machines (W.L.L.) logo">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%2312336F%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 text-anchor=%22middle%22 fill=%22%23FFFFFF%22 font-family=%22sans-serif%22 font-weight=%22800%22>K</text></svg>">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="/css/product.css">
+<link rel="stylesheet" href="/css/legal.css">
+<noscript><style>
+  /* Without JavaScript the menu button cannot open the panel, so show the links in the header. */
+  @media (max-width:760px){
+    .site-header{ position:absolute; }
+    .site-header .wrap{ flex-wrap:wrap; gap:0.8rem; }
+    .lg .nav-primary{ position:static; visibility:visible; transform:none; width:100%; height:auto; flex-flow:row wrap; justify-content:flex-start; gap:0.5rem 1.2rem; padding:0; background:none; }
+    .lg .nav-primary a{ font-size:0.95rem; }
+    .lg .nav-toggle{ display:none; }
+    .lg-hero{ padding-top:14rem; }
+  }
+</style></noscript>
+</head>
+<body class="pd lg">
+<!-- In-page links are written /support/#id, not #id: js/script.js intercepts "#id" links, which would
+     stop the skip link moving keyboard focus and would ignore the reduced-motion setting. -->
+<a class="lg-skip" href="/support/#main">Skip to main content</a>
+
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap">
+    <a href="/" class="brand">
+      <img src="/assets/kbm-logo-white.png" alt="KBM, Khorafi Business Machines: home page" width="600" height="231">
+      <span><small>Khorafi Business Machines (W.L.L.)</small></span>
+    </a>
+    <nav class="nav-primary" id="navPrimary" aria-label="Main">
+      <a href="/dbmanager.html">KBM DBManager</a>
+      <a href="/tenderflow.html">KBM TenderFlow</a>
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/support/#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-controls="navPrimary" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- ================= TITLE ================= -->
+<div class="lg-hero bg-stripes">
+  <div class="edge-stripes" aria-hidden="true"><span class="l1"></span><span class="l2"></span><span class="r1"></span><span class="r2"></span><span class="r3"></span><span class="r4"></span></div>
+  <img class="lg-towers" src="/assets/illustration/kuwait-skyline.svg" alt="" width="1600" height="600">
+  <div class="wrap">
+    <span class="lg-tag">KBM products and services</span>
+    <h1>KBM Product Support</h1>
+    <p>Help with installing, using and maintaining KBM products, including products obtained through Microsoft Marketplace.</p>
+    <div class="pd-actions">
+      <a class="pd-btn" href="mailto:info@kbm-kw.com?subject=KBM%20product%20support%20request&amp;body=Organization%3A%0D%0AProduct%20and%20version%3A%0D%0ADeployment%20type%20%28SaaS%2C%20on-premises%2C%20customer-hosted%2C%20hybrid%2C%20KBM-hosted%29%3A%0D%0AEnvironment%20%28production%20or%20test%2C%20platform%29%3A%0D%0AMarketplace%20subscription%20ID%20%28if%20any%29%3A%0D%0ATime%20of%20issue%20and%20time%20zone%3A%0D%0AExact%20error%3A%0D%0ASteps%20to%20reproduce%3A%0D%0AImpact%3A%0D%0A%0D%0ADo%20not%20include%20passwords%2C%20private%20keys%2C%20access%20tokens%20or%20sensitive%20data.">E-mail info@kbm-kw.com</a>
+      <a class="pd-btn pd-btn--ghost" href="/support/#request">What to include</a>
+    </div>
+    <!-- On approval, replace this tag with the approved effective date. -->
+    <p class="lg-draft">Draft for KBM legal review</p>
+  </div>
+</div>
+
+<!-- ================= BODY ================= -->
+<div class="lg-body">
+  <div class="wrap lg-grid">
+    <nav class="lg-toc" aria-labelledby="tocTitle">
+      <h2 id="tocTitle">On this page</h2>
+      <ol>
+        <li><a href="/support/#overview">About KBM Product Support</a></li>
+        <li><a href="/support/#categories">Product categories</a></li>
+        <li><a href="/support/#request">How to request support</a></li>
+        <li><a href="/support/#technical">Technical assistance</a></li>
+        <li><a href="/support/#troubleshooting">Troubleshooting</a></li>
+        <li><a href="/support/#installation">Installation assistance</a></li>
+        <li><a href="/support/#documentation">Product documentation</a></li>
+        <li><a href="/support/#updates">Updates and maintenance</a></li>
+        <li><a href="/support/#security">Security vulnerability reporting</a></li>
+        <li><a href="/support/#licensing">Licensing and subscription support</a></li>
+        <li><a href="/support/#availability">Support availability</a></li>
+        <li><a href="/support/#agreements">Customer support agreements</a></li>
+        <li><a href="/support/#contact">Contact</a></li>
+      </ol>
+    </nav>
+
+    <article class="lg-content">
+      <section id="overview">
+        <h2>About KBM Product Support</h2>
+        <p>Khorafi Business Machines (W.L.L.) ("KBM") supports the products it publishes, whether you obtained them through Microsoft Marketplace or directly from KBM. This page explains how to reach us, what to send and where to find other help.</p>
+        <p>The support you are entitled to depends on your product, plan and agreement with KBM. This page is general guidance and does not change those terms.</p>
+      </section>
+
+      <section id="categories">
+        <h2>Product categories</h2>
+        <p>Knowing how your product is delivered helps us direct your request. A product can fall into more than one category. Check its Marketplace listing or your order if you are not sure.</p>
+        <dl class="lg-defs">
+          <div><dt>Software as a service (SaaS)</dt><dd>Products used online, where KBM operates the service. Tell us the service address and the account affected.</dd></div>
+          <div><dt>Installed software</dt><dd>Products that you run on-premises or in your own cloud subscription. Tell us about the platform they run on.</dd></div>
+          <div><dt>Hybrid products</dt><dd>Products with components in your environment and in a hosted service. Tell us which component shows the problem.</dd></div>
+          <div><dt>KBM-hosted and professional services</dt><dd>Environments or work that KBM delivers for you under an agreement. Quote your agreement or project reference.</dd></div>
+        </dl>
+        <p>Product pages: <a href="/dbmanager.html">KBM DBManager</a> and <a href="/tenderflow.html">KBM TenderFlow</a>. This support page also applies to other KBM products published in Microsoft Marketplace.</p>
+      </section>
+
+      <section id="request">
+        <h2>How to request support</h2>
+        <p>E-mail <a href="mailto:info@kbm-kw.com?subject=KBM%20product%20support%20request&amp;body=Organization%3A%0D%0AProduct%20and%20version%3A%0D%0ADeployment%20type%20%28SaaS%2C%20on-premises%2C%20customer-hosted%2C%20hybrid%2C%20KBM-hosted%29%3A%0D%0AEnvironment%20%28production%20or%20test%2C%20platform%29%3A%0D%0AMarketplace%20subscription%20ID%20%28if%20any%29%3A%0D%0ATime%20of%20issue%20and%20time%20zone%3A%0D%0AExact%20error%3A%0D%0ASteps%20to%20reproduce%3A%0D%0AImpact%3A%0D%0A%0D%0ADo%20not%20include%20passwords%2C%20private%20keys%2C%20access%20tokens%20or%20sensitive%20data.">info@kbm-kw.com</a> from your business address. A complete first message helps us understand the problem without asking you for the basics. Please include:</p>
+        <ul>
+          <li><strong>Product and version:</strong> the product name and the version or build number;</li>
+          <li><strong>Deployment type:</strong> SaaS, on-premises, customer-hosted, hybrid or KBM-hosted;</li>
+          <li><strong>Environment:</strong> production or test, operating system, container or cloud platform, database and browser, as relevant;</li>
+          <li><strong>Time of issue:</strong> when it started, with the time zone, and whether it is continuing;</li>
+          <li><strong>Exact error:</strong> the full message or code, copied as text where possible;</li>
+          <li><strong>Steps to reproduce:</strong> what you did, what you expected and what happened;</li>
+          <li><strong>Impact:</strong> who and what is affected, and any workaround;</li>
+          <li><strong>Logs and screenshots:</strong> only the relevant part, with personal and confidential details redacted.</li>
+        </ul>
+        <div class="lg-note">
+          <h3>Never e-mail secrets or sensitive data</h3>
+          <p>Do not send passwords, private keys, access tokens, connection strings that contain credentials, or sensitive personal or business data. Check logs and screenshots before you attach them. If you have sent a secret by mistake, revoke or change it immediately, then tell us.</p>
+        </div>
+        <p>If a production system is affected, write "URGENT" at the start of the subject. This helps us identify the request. It does not change the response terms in your agreement.</p>
+      </section>
+
+      <section id="technical">
+        <h2>Technical assistance</h2>
+        <p>You can ask us about product behavior, configuration, errors, integrations that the product supports and suspected defects. If the cause lies in a system that KBM does not supply, such as your network, identity provider or cloud platform, you may also need to involve the team or vendor responsible for it.</p>
+        <p>Custom development, data migration, training and changes to your environment are not necessarily part of product support. They may need a separate agreement.</p>
+      </section>
+
+      <section id="troubleshooting">
+        <h2>Troubleshooting</h2>
+        <p>These checks can resolve some problems, and the results are useful to us if you still need help:</p>
+        <ol>
+          <li>Check whether the problem affects one user, one browser or everyone.</li>
+          <li>Note what changed recently, such as an update, a configuration change, an expired certificate or a new network rule.</li>
+          <li>Confirm that the systems the product depends on are running and can be reached.</li>
+          <li>Look in the product logs at the time of the issue and copy the first related error.</li>
+          <li>Compare your settings with the product documentation.</li>
+          <li>If it is safe to do so, try the same steps in a test environment.</li>
+        </ol>
+        <p>Before you restart, reinstall or restore a production system, save the relevant logs and make sure that you have a usable backup.</p>
+      </section>
+
+      <section id="installation">
+        <h2>Installation assistance</h2>
+        <p>Start with the installation instructions for your product and check its requirements. If you need help, tell us the target platform, the step you reached, the command or screen involved and the result.</p>
+        <p>For on-premises and customer-hosted products, your team keeps control of the environment and carries out or approves the changes. If you would like KBM to plan or perform an installation, contact us to discuss the scope and terms.</p>
+      </section>
+
+      <section id="documentation">
+        <h2>Product documentation</h2>
+        <p>Documentation is specific to each product. Check the links on the product's Marketplace listing or product page first.</p>
+        <ul>
+          <li><a href="https://db-manager.readthedocs.io/en/latest/" target="_blank" rel="noopener">KBM DBManager documentation (opens in a new tab)</a></li>
+          <li><a href="/tenderflow.html">KBM TenderFlow product page</a></li>
+        </ul>
+        <p>If you cannot find the document you need, e-mail us with the product name and version.</p>
+      </section>
+
+      <section id="updates">
+        <h2>Updates and maintenance</h2>
+        <ul>
+          <li><strong>SaaS and KBM-hosted services:</strong> KBM maintains the parts of the service that it operates. Any commitments on maintenance windows or notice are those in your agreement.</li>
+          <li><strong>On-premises and customer-hosted products:</strong> your team decides when to install updates, unless your agreement says otherwise. Read any release notes, take a backup and test before updating production.</li>
+          <li><strong>Hybrid products:</strong> check that the components in your environment remain compatible with the hosted service.</li>
+        </ul>
+        <p>When you report a problem, we may ask you to confirm it on a current version, because it may already have been corrected.</p>
+      </section>
+
+      <section id="security">
+        <h2>Security vulnerability reporting</h2>
+        <p>If you believe you have found a security vulnerability in a KBM product or service, e-mail <a href="mailto:info@kbm-kw.com?subject=Security%20vulnerability%20report">info@kbm-kw.com</a> with "Security vulnerability report" in the subject. Include the product and version, the component affected, a short description and the possible impact.</p>
+        <ul>
+          <li>Do not include live credentials, personal data or other people's information.</li>
+          <li>If the technical details are sensitive, send a summary first and ask us how to share the rest securely.</li>
+          <li>Do not access, change or delete data that is not yours, and do not disrupt a service.</li>
+          <li>Please do not disclose the issue publicly before KBM has had a reasonable opportunity to investigate it.</li>
+        </ul>
+        <p>Test only systems that you own or have permission to test. This page does not give permission to test KBM or customer systems.</p>
+      </section>
+
+      <section id="licensing">
+        <h2>Licensing and subscription support</h2>
+        <p>For help with activation, plans, renewals, private offers or license questions, e-mail us with:</p>
+        <ul>
+          <li>your organization and the product name;</li>
+          <li>your <strong>Marketplace subscription ID</strong>, if you purchased through Microsoft Marketplace;</li>
+          <li>the plan or offer, and the message shown if activation failed.</li>
+        </ul>
+        <p>We do not need your Microsoft account password or payment card details, so please do not send them.</p>
+        <p>Microsoft invoices Marketplace purchases. For invoice and payment questions, you can also open a billing request in the Azure portal.</p>
+      </section>
+
+      <section id="availability">
+        <h2>Support availability</h2>
+        <dl class="lg-defs">
+          <div><dt>Hours</dt><dd>Sunday to Thursday, 8:00 to 17:00 Kuwait time (GMT+3)</dd></div>
+          <div><dt>Languages</dt><dd>Arabic and English</dd></div>
+        </dl>
+        <p>These are general contact hours, not a commitment to respond to or resolve a request within a particular time. Public holidays may affect availability. Where your agreement sets different hours, the agreement applies.</p>
+      </section>
+
+      <section id="agreements">
+        <h2>Customer support agreements</h2>
+        <p>Any response times, service levels, escalation routes and included services are those defined in the agreement between KBM and your organization. If you have an agreement, quote its reference in your request and use any contact route it gives you.</p>
+        <p>If you do not have a support agreement and would like to discuss one, e-mail us with the product, the number of environments and the coverage you need.</p>
+        <p>Information that you send for support is handled as described in the <a href="/privacy/">KBM privacy policy</a> and any supplement for your product.</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="lg-cta">
+          <p><strong>Need help with a KBM product?</strong> The button opens an e-mail with the details we need already listed. Please leave out passwords, private keys, access tokens and sensitive data.</p>
+          <a class="pd-btn" href="mailto:info@kbm-kw.com?subject=KBM%20product%20support%20request&amp;body=Organization%3A%0D%0AProduct%20and%20version%3A%0D%0ADeployment%20type%20%28SaaS%2C%20on-premises%2C%20customer-hosted%2C%20hybrid%2C%20KBM-hosted%29%3A%0D%0AEnvironment%20%28production%20or%20test%2C%20platform%29%3A%0D%0AMarketplace%20subscription%20ID%20%28if%20any%29%3A%0D%0ATime%20of%20issue%20and%20time%20zone%3A%0D%0AExact%20error%3A%0D%0ASteps%20to%20reproduce%3A%0D%0AImpact%3A%0D%0A%0D%0ADo%20not%20include%20passwords%2C%20private%20keys%2C%20access%20tokens%20or%20sensitive%20data.">E-mail info@kbm-kw.com</a>
+        </div>
+        <address class="lg-contact">
+          <strong>Khorafi Business Machines (W.L.L.)</strong><br>
+          Burj Alshaya, Al Soor Street, Al Mirqab, 27th Floor, Kuwait<br>
+          E-mail: <a href="mailto:info@kbm-kw.com">info@kbm-kw.com</a><br>
+          Telephone: <a href="tel:+9651844433">+965 1844 433</a>
+        </address>
+      </section>
+    </article>
+  </div>
+</div>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer bg-stripes-deep">
+  <div class="wrap footer-social">
+    <span class="footer-social-label">Follow KBM</span>
+    <ul class="social-list" aria-label="KBM on social media">
+      <li><a class="social-link" href="https://www.linkedin.com/company/kbm-kw/" target="_blank" rel="noopener" aria-label="KBM on LinkedIn (opens in a new tab)"><img src="/linkedin.png" alt="" width="36" height="36" loading="lazy"><span>LinkedIn</span></a></li>
+      <li><a class="social-link" href="https://www.youtube.com/@KhorafiBusinessMachines" target="_blank" rel="noopener" aria-label="KBM on YouTube (opens in a new tab)"><img src="/youtube.png" alt="" width="36" height="36" loading="lazy"><span>YouTube</span></a></li>
+      <!-- Instagram and Facebook: no page yet, so they are shown like the others but are not links (same as tenderflow.html). -->
+      <li><span class="social-link"><img src="/instagram.png" alt="" width="36" height="36" loading="lazy"><span>Instagram</span></span></li>
+      <li><span class="social-link"><img src="/facebook.png" alt="" width="36" height="36" loading="lazy"><span>Facebook</span></span></li>
+    </ul>
+    <span class="lg-slogan">Powering Kuwait's digital future</span>
+  </div>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Khorafi Business Machines (W.L.L.)</span>
+    <div class="footer-links">
+      <a href="/">KBM Kuwait</a>
+      <a href="/dbmanager.html">KBM DBManager</a>
+      <a href="/tenderflow.html">KBM TenderFlow</a>
+      <a href="/support/" aria-current="page">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/script.js"></script>
+<script>
+  /* Accessibility additions to the shared menu: announce its state and close it with Escape. */
+  (function () {
+    var btn = document.getElementById("navToggle"), nav = document.getElementById("navPrimary");
+    if (!btn || !nav || !window.MutationObserver) return;
+    new MutationObserver(function () {
+      btn.setAttribute("aria-expanded", nav.classList.contains("is-open") ? "true" : "false");
+    }).observe(nav, { attributes: true, attributeFilter: ["class"] });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { btn.click(); btn.focus(); }
+    });
+  })();
+</script>
+</body>
+</html>
